@@ -29,6 +29,9 @@ Advisor: Professor Yu Zhang -->
 
 ### Publications
 
+- Sicong Cao, Xiaobing Sun, Le Yu, Liping Han, **Mingzhe Hu**, Di Wu, Fu Xiao, Minhui Xue. <u>Lich: Towards Practical Vulnerability Detection with LLM-Assisted Causal Graph Learning</u>. IEEE Transactions on Dependable and Secure Computing. 2026. <https://doi.org/10.1109/TDSC.2026.3750908>
+- Liping Han, Tingting Nie, Le Yu, **Mingzhe Hu**, Tao Yue. <u>RisConFix: LLM-Based Automated Repair of Risk-Prone Drone Configurations</u>. IEEE International Conference on Software Analysis, Evolution and Reengineering (SANER), Limassol, Cyprus, 2026. <https://doi.org/10.1109/SANER67736.2026.00018>
+- Guangyue Ren, Jincheng Wang, Le Yu, Liping Han, **Mingzhe Hu**, Wei Chen, Tingting Liu, Xiapu Luo, Guozi Sun. <u>NASchecker: Automatically Identifying the Performance, Security, and Privacy Issues of NAS Devices</u>. IEEE Internet of Things Journal. 2026, 13(13): 29723-29745. <https://doi.org/10.1109/jiot.2026.3686461>
 - Jun Li, Liang Chen, Wenzhang Wu, **Mingzhe Hu**. <u>Toward Continuous Service in Enterprise-Level Distributed Block Storage Systems</u>. 55th International Conference on Parallel Processing (ICPP 2026), pages 575–583, Singapore, September, 2026. <https://dl.acm.org/doi/10.1145/3832810.3832870>
 - **胡明哲**,丁秋然,张子涵,谢金言,于乐,韩丽萍. <u>Python软件包库中C/C++外部语言调用的安全性分析</u>. 软件学报. 2026, 37(7):2719-2741. <http://dx.doi.org/10.13328/j.cnki.jos.007584>
 - Jinyan Xie, Yingzhou Zhang, **Mingzhe Hu**, Liping Han, Le Yu, Qiuran Ding. <u>Clash: Enhancing Context-Sensitivity in Data-Flow Analysis for Mitigating the Impact of Indirect Calls</u>. Journal of Systems and Software. 2026, 235: 112753. <https://doi.org/10.1016/j.jss.2025.112753>
